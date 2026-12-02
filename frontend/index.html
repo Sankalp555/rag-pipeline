@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RAG Pipeline</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="header">
+        <p class="eyebrow">Foundation</p>
+        <h1>RAG Pipeline</h1>
+        <p class="lede">
+          This page only checks that the browser can reach FastAPI, and that
+          FastAPI can reach Qdrant Cloud. No documents or vectors are stored.
+        </p>
+      </header>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>API</h2>
+          <p>GET /health</p>
+        </div>
+        <button id="check-api" type="button">Check FastAPI</button>
+        <pre id="api-result" class="result" aria-live="polite">Not checked yet.</pre>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>Qdrant Cloud</h2>
+          <p>GET /health/qdrant</p>
+        </div>
+        <button id="check-qdrant" type="button">Check Qdrant</button>
+        <pre id="qdrant-result" class="result" aria-live="polite">Not checked yet.</pre>
+      </section>
+    </main>
+    <script src="js/app.js"></script>
+  </body>
+</html>
